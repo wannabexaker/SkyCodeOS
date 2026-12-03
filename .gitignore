@@ -48,3 +48,8 @@ Thumbs.db
 
 # README analysis cache (per-run, never committed)
 docs/notes.md
+
+# Owner's private agent instructions (kept on disk, never published)
+CLAUDE.md
+**/CLAUDE.md
+AGENTS.md
