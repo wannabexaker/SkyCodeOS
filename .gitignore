@@ -56,3 +56,7 @@ AGENTS.md
 
 # Local-only working files (plans, notes, backups)
 /.scratch/
+
+# AI-agent instructions (local only)
+/.agent.md
+/.github/copilot-instructions.md
