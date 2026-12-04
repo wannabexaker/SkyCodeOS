@@ -24,7 +24,7 @@ These files are the single source of truth. Read them before implementing anythi
 | `docs/architecture.md` | Layer stack, forbidden crossings, allowed crossings with risk mitigations |
 | `docs/protocol.md` | SkyCore JSON request/response contracts, ApprovalToken format, 13-step validation |
 | `docs/schemas.md` | All SQLite DDL — 13 tables, FTS5 triggers, append-only triggers, retrieval ranking |
-| `docs/ROADMAP.md` | Phase deliverables, exit gates, build order |
+| `.scratch/2026-12-04-ROADMAP.md` | Phase deliverables, exit gates, build order (local only, not published) |
 | `docs/agent-definition.md` | soul/heart/mind/doctrine YAML schemas |
 | `docs/cli-reference.md` | All CLI commands, flags, exit codes |
 | `docs/sandbox-policy.md` | Terminal/tool isolation, allowlisted commands |

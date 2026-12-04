@@ -132,7 +132,7 @@ SkyCodeOS/
 ├── contracts/                   — SkyEvent, SkyCursor, SkyCapabilityInfo
 ├── cli/                         — scos binary
 ├── memory/migrations/           — SQLite schema (FTS5, append-only triggers)
-├── docs/                        — architecture, protocol, schemas, roadmap
+├── docs/                        — architecture, protocol, schemas, specs
 └── boundary-tests/              — compile-fail layer-crossing enforcement
 ```
 

@@ -53,3 +53,6 @@ docs/notes.md
 CLAUDE.md
 **/CLAUDE.md
 AGENTS.md
+
+# Local-only working files (plans, notes, backups)
+/.scratch/
