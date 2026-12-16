@@ -60,3 +60,4 @@ AGENTS.md
 # AI-agent instructions (local only)
 /.agent.md
 /.github/copilot-instructions.md
+.claude/skills/
